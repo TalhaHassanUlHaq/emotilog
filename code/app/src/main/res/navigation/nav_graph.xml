@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/EmotionFragment">
+
+    <fragment
+        android:id="@+id/EmotionFragment"
+        android:name="com.example.a27100306_assignment1.EmotionFragment"
+        android:label="@string/emotion_fragment_label"
+        tools:layout="@layout/fragment_emotion">
+
+        <action
+            android:id="@+id/action_EmotionFragment_to_LogListFragment"
+            app:destination="@id/LogListFragment" />
+
+        <action
+            android:id="@+id/action_EmotionFragment_to_SummaryFragment"
+            app:destination="@id/SummaryFragment" />
+
+        <action
+            android:id="@+id/action_EmotionFragment_to_EditorFragment"
+            app:destination="@id/EmotionEditorFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/LogListFragment"
+        android:name="com.example.a27100306_assignment1.LogListFragment"
+        android:label="@string/log_list_title"
+        tools:layout="@layout/fragment_log_list" />
+
+    <fragment
+        android:id="@+id/SummaryFragment"
+        android:name="com.example.a27100306_assignment1.SummaryFragment"
+        android:label="@string/summary_title"
+        tools:layout="@layout/fragment_summary" />
+
+    <fragment
+        android:id="@+id/EmotionEditorFragment"
+        android:name="com.example.a27100306_assignment1.EmotionEditorFragment"
+        android:label="@string/editor_title"
+        tools:layout="@layout/fragment_emotion_editor" />
+</navigation>

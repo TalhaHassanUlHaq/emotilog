@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_pastel">#FFF4F8</color>
+    <color name="emotion_happy">#FFF6B93B</color>
+    <color name="emotion_sad">#FF74B9FF</color>
+    <color name="emotion_angry">#FFFF6B6B</color>
+    <color name="emotion_calm">#FF55EFC4</color>
+    <color name="emotion_excited">#FFFFA94D</color>
+    <color name="emotion_tired">#FFB2BEC3</color>
+    <color name="action_logs">#FF9B8BFF</color>
+    <color name="action_summary">#FF6CD4C5</color>
+</resources>
